@@ -1,48 +1,37 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
-* {
-   margin: 0;
-   padding: 0;
-}
-
-body {
-   font-family: "Outfit", sans-serif;
-   background-color: hsl(212, 45%, 89%);
-   min-height: 100vh;
-   display: flex;
-   align-items: center;
-   font-size: 15px;
-}
-
-.container {
-   max-width: 360px;
-   margin: 0 auto;
-}
-
-.card {
-   background-color: hsl(0, 0%, 100%);
-   border-radius: 17px;
-   padding: 18px;
-   text-align: center;
-   margin: 0 1em;
-}
-
-.card img {
-   width: 100%;
-    border-radius: 12px;
-}
-
-.text {
-    padding: 22px 10px;
+img {
+  border-radius: 100px 100px 100px 100px;
+  height: 200px;
 }
 
 h2 {
-   color: hsl(218, 44%, 22%);
-   padding-bottom: 15px;
-  
+  font-size: 15px;
+  font-weight: bold;
 }
 
-p {
-   color: hsl(220, 15%, 55%);
-   
+h3 {
+  color: rgb(164, 245, 59);
 }
-  
+
+body {
+  background-color: rgb(19, 19, 19);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color: white;
+  text-align: center;
+}
+
+a {
+  background-color: #444444;
+  font-size: 20px;
+  border-radius: 100px;
+  padding: 10px;
+  display: block;
+  text-align: center;
+  margin: 10px;
+  color: rgb(255, 255, 255)
+}
+
+div {
+  background-color: #2e2e2e;
+  padding: 10px;
+  border-radius: 20px;
+  margin: 125px 750px 10px 750px;
+}
